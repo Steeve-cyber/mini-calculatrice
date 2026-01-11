@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculatrice Web Simple</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculatrice">
+        <div class="ecran" id="ecran">0</div>
+        <div class="boutons">
+            <button onclick="ajouter('7')">7</button>
+            <button onclick="ajouter('8')">8</button>
+            <button onclick="ajouter('9')">9</button>
+            <button class="division" onclick="division()">/</button>
+            <button onclick="ajouter('4')">4</button>
+            <button onclick="ajouter('5')">5</button>
+            <button onclick="ajouter('6')">6</button>
+            <button class="multiplication" onclick="multiplication()">*</button>
+            <button onclick="ajouter('1')">1</button>
+            <button onclick="ajouter('2')">2</button>
+            <button onclick="ajouter('3')">3</button>
+            <button class="addition" onclick="addition()">-</button>
+            <button onclick="ajouter('0')">0</button>
+            <button class="effacer" onclick="effacer()">c</button>
+            <button class="egal" onclick="calculer()">=</button>
+            <button class="soustraction" onclick="soustraction()">+</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
